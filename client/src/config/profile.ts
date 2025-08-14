@@ -7,9 +7,10 @@ export const profileConfig = {
     title: "Architectural Designer & 3D Visualization",
     location: "Baga 84 Sel baung Street Bawgawaddy, Bawgawaddy Quarter, Kyaukse, 05151, Burma(Myanmar)",
     email: "setpaingphyo2010@gmail.com",
+    phone: "+959976916333",
     rate: "$20.00",
     availability: "More than 30 hrs/week",
-    profileImage: "@assets/AZP06279aew_1755172241109.png",
+    profileImage: "/assets/profile.png",
     socialLinks: {
       facebook: "https://www.facebook.com/set.paingphyo.49534/",
       linkedin: "https://www.facebook.com/set.paingphyo.49534/",
@@ -197,6 +198,14 @@ export const profileConfig = {
     title: "Get In Touch",
     subtitle: "Ready to bring your architectural vision to life? Let's discuss your project",
     info: [
+      {
+        title: "Email",
+        value: "setpaingphyo2010@gmail.com"
+      },
+      {
+        title: "Phone",
+        value: "+959976916333"
+      },
       {
         title: "Location",
         value: "Baga 84 Sel baung Street Bawgawaddy, Bawgawaddy Quarter, Kyaukse, 05151, Burma(Myanmar)"

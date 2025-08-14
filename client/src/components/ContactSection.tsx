@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MapPin, Clock, DollarSign, Languages, Linkedin, Instagram, Mail, Facebook } from "lucide-react";
+import { MapPin, Clock, DollarSign, Languages, Linkedin, Instagram, Mail, Facebook, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -23,20 +23,28 @@ export default function ContactSection() {
 
   const contactInfo = [
     {
-      icon: MapPin,
+      icon: Mail,
       ...profileConfig.contact.info[0],
     },
     {
-      icon: Clock,
+      icon: Phone,
       ...profileConfig.contact.info[1],
     },
     {
-      icon: DollarSign,
+      icon: MapPin,
       ...profileConfig.contact.info[2],
     },
     {
-      icon: Languages,
+      icon: Clock,
       ...profileConfig.contact.info[3],
+    },
+    {
+      icon: DollarSign,
+      ...profileConfig.contact.info[4],
+    },
+    {
+      icon: Languages,
+      ...profileConfig.contact.info[5],
     },
   ];
 
