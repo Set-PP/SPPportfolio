@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { profileConfig } from "@/config/profile";
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -70,7 +71,7 @@ export default function Navigation() {
               className="text-2xl font-bold text-primary hover:text-accent transition-colors duration-300"
               data-testid="logo-button"
             >
-              Set P.
+              {profileConfig.personal.name}
             </button>
           </motion.div>
 

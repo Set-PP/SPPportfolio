@@ -1,32 +1,8 @@
 import { motion } from "framer-motion";
+import { profileConfig } from "@/config/profile";
 
 export default function SkillsSection() {
-  const skillCategories = [
-    {
-      title: "Design Software",
-      skills: [
-        { name: "Autodesk AutoCAD", level: 95 },
-        { name: "SketchUp", level: 90 },
-        { name: "Lumion", level: 88 },
-      ],
-    },
-    {
-      title: "Specializations",
-      skills: [
-        { name: "Architectural Design", level: 95 },
-        { name: "Residential Design", level: 92 },
-        { name: "Interior Design", level: 85 },
-      ],
-    },
-    {
-      title: "Technical Skills",
-      skills: [
-        { name: "Construction", level: 90 },
-        { name: "3D Modeling", level: 93 },
-        { name: "Visualization", level: 91 },
-      ],
-    },
-  ];
+  const skillCategories = profileConfig.skills.categories;
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -61,11 +37,10 @@ export default function SkillsSection() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl font-bold text-primary mb-4" data-testid="skills-title">
-            Skills & Expertise
+            {profileConfig.skills.title}
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Comprehensive technical skills across architectural design and
-            visualization
+            {profileConfig.skills.subtitle}
           </p>
         </motion.div>
 

@@ -1,64 +1,13 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { profileConfig } from "@/config/profile";
 
 export default function PortfolioSection() {
-  const portfolioProjects = [
-    {
-      id: 1,
-      title: "4D X8D Contemporary Residential Building",
-      description:
-        "A stunning contemporary residential project featuring modern architectural elements and sustainable design principles.",
-      image:
-        "https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      tags: ["Residential", "Contemporary", "3D Modeling"],
-    },
-    {
-      id: 2,
-      title: "2.5 Story Residential Project",
-      description:
-        "An innovative multi-level residential design that maximizes space efficiency while maintaining aesthetic appeal.",
-      image:
-        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      tags: ["Multi-Story", "Residential", "Space Planning"],
-    },
-    {
-      id: 3,
-      title: "PROJECT NANSHAE (22 x40')",
-      description:
-        "A compact yet comprehensive residential project designed to maximize functionality within limited space constraints.",
-      image:
-        "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      tags: ["Compact Design", "Residential", "Efficient Layout"],
-    },
-    {
-      id: 4,
-      title: "Luxury Villa Resort",
-      description:
-        "Exclusive residential complex featuring luxury amenities and breathtaking architectural design.",
-      image:
-        "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      tags: ["Luxury", "Resort", "3D Rendering"],
-    },
-    {
-      id: 5,
-      title: "Minimalist Apartments",
-      description:
-        "A modern apartment complex emphasizing clean lines and minimalist design principles.",
-      image:
-        "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      tags: ["Minimalist", "Apartments", "Modern"],
-    },
-    {
-      id: 6,
-      title: "Urban Townhouses",
-      description:
-        "Contemporary townhouse development designed for urban living with modern amenities.",
-      image:
-        "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-      tags: ["Urban", "Townhouses", "Development"],
-    },
-  ];
+  const portfolioProjects = profileConfig.portfolio.projects.map((project, index) => ({
+    id: index + 1,
+    ...project,
+  }));
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -97,10 +46,10 @@ export default function PortfolioSection() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl font-bold text-primary mb-4" data-testid="portfolio-title">
-            Portfolio
+            {profileConfig.portfolio.title}
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Explore my latest architectural projects and 3D visualizations
+            {profileConfig.portfolio.subtitle}
           </p>
         </motion.div>
 

@@ -7,6 +7,17 @@ This is a full-stack web application built with React and Express.js, featuring 
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
+Content editing: User wants easy editing capabilities for all text and images.
+
+## Recent Changes
+
+### Content Management System (August 14, 2025)
+- **Configuration-Based Content**: Implemented centralized content management through `client/src/config/profile.ts`
+- **Easy Editing**: All text, images, and portfolio content can now be modified in one file
+- **Auto-reload**: Website updates automatically when configuration changes are saved
+- **Documentation**: Created `EDITING_GUIDE.md` with simple instructions for content updates
+- **Profile Photo Management**: Supports both web URLs and local asset imports for profile images
+- **Portfolio Flexibility**: Easy addition/modification of portfolio projects, skills, and employment history
 
 ## System Architecture
 

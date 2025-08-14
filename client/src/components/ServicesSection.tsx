@@ -8,50 +8,33 @@ import {
   Video,
   Check,
 } from "lucide-react";
+import { profileConfig } from "@/config/profile";
 
 export default function ServicesSection() {
   const services = [
     {
       icon: Compass,
-      title: "Architectural Design & Planning",
-      description:
-        "Complete architectural design solutions from initial concept development to detailed construction drawings and planning documentation.",
-      features: ["Concept Development", "Technical Drawings", "Planning Applications"],
+      ...profileConfig.services.servicesList[0],
     },
     {
       icon: Box,
-      title: "3D Modeling & Visualization",
-      description:
-        "High-quality 3D models and photorealistic renderings that bring your architectural concepts to life with stunning detail.",
-      features: ["3D Modeling", "Photorealistic Rendering", "Virtual Walkthroughs"],
+      ...profileConfig.services.servicesList[1],
     },
     {
       icon: Home,
-      title: "Residential Design",
-      description:
-        "Specialized in residential architecture from single-family homes to multi-story residential complexes with modern design principles.",
-      features: ["Single-Family Homes", "Multi-Story Buildings", "Interior Layout"],
+      ...profileConfig.services.servicesList[2],
     },
     {
       icon: Wrench,
-      title: "Construction Documentation",
-      description:
-        "Comprehensive construction drawings and documentation to ensure seamless project execution and building compliance.",
-      features: ["Working Drawings", "Specifications", "Code Compliance"],
+      ...profileConfig.services.servicesList[3],
     },
     {
       icon: Palette,
-      title: "Interior Design",
-      description:
-        "Complete interior design solutions that harmonize functionality and aesthetics to create inspiring living and working spaces.",
-      features: ["Space Planning", "Material Selection", "Furniture Layout"],
+      ...profileConfig.services.servicesList[4],
     },
     {
       icon: Video,
-      title: "Animation & Presentation",
-      description:
-        "Dynamic architectural animations and professional presentations that effectively communicate your design vision to clients and stakeholders.",
-      features: ["3D Animations", "Fly-through Videos", "Presentation Design"],
+      ...profileConfig.services.servicesList[5],
     },
   ];
 
@@ -88,11 +71,10 @@ export default function ServicesSection() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl font-bold text-primary mb-4" data-testid="services-title">
-            My Core Services
+            {profileConfig.services.title}
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Comprehensive architectural design solutions from concept to
-            visualization
+            {profileConfig.services.subtitle}
           </p>
         </motion.div>
 

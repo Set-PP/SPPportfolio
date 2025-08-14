@@ -8,6 +8,7 @@ import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
+import { profileConfig } from "@/config/profile";
 
 export default function ContactSection() {
   const [formData, setFormData] = useState({
@@ -23,23 +24,19 @@ export default function ContactSection() {
   const contactInfo = [
     {
       icon: MapPin,
-      title: "Location",
-      value: "Mueang Nonthaburi, Thailand",
+      ...profileConfig.contact.info[0],
     },
     {
       icon: Clock,
-      title: "Availability",
-      value: "More than 30 hrs/week",
+      ...profileConfig.contact.info[1],
     },
     {
       icon: DollarSign,
-      title: "Hourly Rate",
-      value: "$20.00/hr",
+      ...profileConfig.contact.info[2],
     },
     {
       icon: Languages,
-      title: "Languages",
-      value: "English (Conversational), Burmese (Native)",
+      ...profileConfig.contact.info[3],
     },
   ];
 
@@ -84,7 +81,7 @@ export default function ContactSection() {
       {/* Background */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+          src={profileConfig.contact.backgroundImage}
           alt="Professional architectural workspace with drafting tools"
           className="w-full h-full object-cover opacity-5"
         />
@@ -99,11 +96,10 @@ export default function ContactSection() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl font-bold text-primary mb-4" data-testid="contact-title">
-            Get In Touch
+            {profileConfig.contact.title}
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Ready to bring your architectural vision to life? Let's discuss your
-            project
+            {profileConfig.contact.subtitle}
           </p>
         </motion.div>
 
@@ -185,7 +181,7 @@ export default function ContactSection() {
             <Card className="shadow-2xl">
               <CardContent className="p-8">
                 <h3 className="text-2xl font-semibold text-primary mb-6">
-                  Send Me a Message
+                  {profileConfig.contact.form.title}
                 </h3>
 
                 <form onSubmit={handleSubmit} className="space-y-6" data-testid="contact-form">
@@ -247,11 +243,11 @@ export default function ContactSection() {
                         <SelectValue placeholder="Select project type" />
                       </SelectTrigger>
                       <SelectContent>
-                        <SelectItem value="residential">Residential Design</SelectItem>
-                        <SelectItem value="visualization">3D Visualization</SelectItem>
-                        <SelectItem value="planning">Architectural Planning</SelectItem>
-                        <SelectItem value="interior">Interior Design</SelectItem>
-                        <SelectItem value="documentation">Construction Documentation</SelectItem>
+                        {profileConfig.contact.form.projectTypes.map((type) => (
+                          <SelectItem key={type.value} value={type.value}>
+                            {type.label}
+                          </SelectItem>
+                        ))}
                       </SelectContent>
                     </Select>
                   </div>

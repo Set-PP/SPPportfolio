@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { profileConfig } from "@/config/profile";
 
 export default function Footer() {
   const scrollToSection = (sectionId: string) => {
@@ -26,9 +27,9 @@ export default function Footer() {
           transition={{ duration: 0.6 }}
           className="text-center"
         >
-          <h3 className="text-2xl font-bold mb-4" data-testid="footer-title">Set P.</h3>
+          <h3 className="text-2xl font-bold mb-4" data-testid="footer-title">{profileConfig.personal.name}</h3>
           <p className="text-primary-foreground/80 mb-6">
-            Architectural Designer & 3D Visualization Specialist
+            {profileConfig.footer.subtitle}
           </p>
           <div className="flex justify-center space-x-6 mb-8 flex-wrap">
             {navItems.map((item) => (
@@ -44,8 +45,7 @@ export default function Footer() {
           </div>
           <div className="border-t border-primary-foreground/20 pt-8">
             <p className="text-primary-foreground/60" data-testid="footer-copyright">
-              &copy; 2024 Set P. All rights reserved. | Designed with passion for
-              architectural excellence
+              {profileConfig.footer.copyright}
             </p>
           </div>
         </motion.div>

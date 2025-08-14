@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { MapPin, Clock, Share2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { profileConfig } from "@/config/profile";
 
 export default function HeroSection() {
   const scrollToSection = (sectionId: string) => {
@@ -19,7 +20,7 @@ export default function HeroSection() {
       {/* Background */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80"
+          src={profileConfig.hero.backgroundImage}
           alt="Professional designer workspace"
           className="w-full h-full object-cover opacity-10"
         />
@@ -43,7 +44,7 @@ export default function HeroSection() {
             >
               <div className="flex items-center space-x-2">
                 <MapPin className="text-accent" size={16} />
-                <span>Mueang Nonthaburi, Thailand</span>
+                <span>{profileConfig.personal.location}</span>
               </div>
               <span className="text-xs bg-accent/10 text-accent px-2 py-1 rounded-full">
                 Available
@@ -61,8 +62,7 @@ export default function HeroSection() {
               className="text-5xl lg:text-6xl font-bold text-primary leading-tight"
               data-testid="hero-title"
             >
-              Architectural Designer &{" "}
-              <span className="text-accent">3D Visualization</span>
+              {profileConfig.hero.headline}
             </motion.h1>
 
             {/* Description */}
@@ -73,11 +73,7 @@ export default function HeroSection() {
               className="text-xl text-muted-foreground leading-relaxed max-w-2xl"
               data-testid="hero-description"
             >
-              I'm a passionate designer with expertise in creating stunning 3D
-              models and architectural visualizations that bring design concepts
-              to life. With a keen eye for detail and a deep understanding of
-              spatial design principles, I transform architectural ideas into
-              photorealistic renderings and immersive 3D experiences.
+              {profileConfig.hero.description}
             </motion.p>
 
             {/* Rate and Availability */}
@@ -88,12 +84,12 @@ export default function HeroSection() {
               className="flex flex-wrap items-center gap-6"
             >
               <div className="flex items-center space-x-2">
-                <span className="text-3xl font-bold text-accent">$20.00</span>
+                <span className="text-3xl font-bold text-accent">{profileConfig.personal.rate}</span>
                 <span className="text-muted-foreground">/hr</span>
               </div>
               <div className="flex items-center space-x-2 text-muted-foreground">
                 <Clock className="text-accent" size={20} />
-                <span>More than 30 hrs/week</span>
+                <span>{profileConfig.personal.availability}</span>
               </div>
             </motion.div>
 
@@ -138,8 +134,8 @@ export default function HeroSection() {
                 className="absolute inset-0 bg-gradient-to-br from-accent/20 to-accent/40 rounded-full"
               />
               <img
-                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=800"
-                alt="Set P. - Professional Headshot"
+                src={profileConfig.personal.profileImage}
+                alt={`${profileConfig.personal.name} - Professional Headshot`}
                 className="relative z-10 w-72 h-72 rounded-full object-cover shadow-2xl mx-auto mt-4 ml-4"
                 data-testid="profile-image"
               />

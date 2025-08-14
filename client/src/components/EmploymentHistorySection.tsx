@@ -2,35 +2,21 @@ import { motion } from "framer-motion";
 import { Building, Compass, Rocket } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { profileConfig } from "@/config/profile";
 
 export default function EmploymentHistorySection() {
   const employmentHistory = [
     {
       icon: Building,
-      title: "Founder | ZawG Design Studio",
-      duration: "February 2019 - Present",
-      description:
-        "As the founder of Zaw G Design Studio, I have successfully delivered over 200 architectural designs and high-quality renderings alongside my expert team. With our extensive experience and skilled professionals, we are committed to providing exceptional projects that exceed client expectations.",
-      tags: ["Leadership", "Project Management", "Team Building"],
-      current: true,
+      ...profileConfig.employment.history[0],
     },
     {
       icon: Compass,
-      title: "Architectural Designer | Zaw G",
-      duration: "February 2019 - Present",
-      description:
-        "As a Designer and Drafter I created over 200 Residential Design for Construction Company, B2B Projects and Freelance.",
-      tags: ["Residential Design", "B2B Projects", "Freelance"],
-      current: true,
+      ...profileConfig.employment.history[1],
     },
     {
       icon: Rocket,
-      title: "Founder | Zaw G Design Studio",
-      duration: "February 2018 - Present",
-      description:
-        "Established the foundation of my architectural design practice, focusing on residential projects and building a strong client base through quality work and professional service.",
-      tags: ["Startup", "Business Development", "Client Relations"],
-      current: false,
+      ...profileConfig.employment.history[2],
     },
   ];
 
@@ -70,10 +56,10 @@ export default function EmploymentHistorySection() {
           className="text-center mb-16"
         >
           <h2 className="text-4xl font-bold text-primary mb-4" data-testid="employment-title">
-            Employment History
+            {profileConfig.employment.title}
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Professional journey and career progression
+            {profileConfig.employment.subtitle}
           </p>
         </motion.div>
 
