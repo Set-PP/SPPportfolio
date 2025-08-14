@@ -124,10 +124,10 @@ export const profileConfig = {
         tags: ["Minimalist", "Apartments", "Modern"]
       },
       {
-        title: "Urban Townhouses",
-        description: "Contemporary townhouse development designed for urban living with modern amenities.",
-        image: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
-        tags: ["Urban", "Townhouses", "Development"]
+        title: "Bar Design",
+        description: "Contemporary bar and restaurant design featuring modern amenities and stylish outdoor seating.",
+        image: "/assets/project6.jpg",
+        tags: ["Commercial", "Bar", "Restaurant"]
       }
     ]
   },
