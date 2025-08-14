@@ -96,7 +96,7 @@ export const profileConfig = {
       {
         title: "4D X8D Contemporary Residential Building",
         description: "A stunning contemporary residential project featuring modern architectural elements and sustainable design principles.",
-        image: "https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+        image: "/assets/project1.jpg",
         tags: ["Residential", "Contemporary", "3D Modeling"]
       },
       {
