@@ -25,7 +25,7 @@ export const profileConfig = {
   hero: {
     headline: "Architectural Designer & 3D Visualization",
     description: "I'm a passionate designer with expertise in creating stunning 3D models and architectural visualizations that bring design concepts to life. With a keen eye for detail and a deep understanding of spatial design principles, I transform architectural ideas into photorealistic renderings and immersive 3D experiences.",
-    backgroundImage: "https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
+    backgroundImage: "/assets/hero-background.png",
   },
 
   // About Section
