@@ -102,7 +102,7 @@ export const profileConfig = {
       {
         title: "2.5 Story Residential Project",
         description: "An innovative multi-level residential design that maximizes space efficiency while maintaining aesthetic appeal.",
-        image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+        image: "/assets/project2.jpg",
         tags: ["Multi-Story", "Residential", "Space Planning"]
       },
       {
