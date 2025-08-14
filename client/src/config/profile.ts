@@ -108,19 +108,19 @@ export const profileConfig = {
       {
         title: "PROJECT NANSHAE (22 x40')",
         description: "A compact yet comprehensive residential project designed to maximize functionality within limited space constraints.",
-        image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+        image: "/assets/project3.jpg",
         tags: ["Compact Design", "Residential", "Efficient Layout"]
       },
       {
-        title: "Luxury Villa Resort",
+        title: "Luxury House 115 street",
         description: "Exclusive residential complex featuring luxury amenities and breathtaking architectural design.",
-        image: "https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+        image: "/assets/project4.jpg",
         tags: ["Luxury", "Resort", "3D Rendering"]
       },
       {
-        title: "Minimalist Apartments",
+        title: "Interior Design",
         description: "A modern apartment complex emphasizing clean lines and minimalist design principles.",
-        image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600",
+        image: "/assets/project5.jpg",
         tags: ["Minimalist", "Apartments", "Modern"]
       },
       {
