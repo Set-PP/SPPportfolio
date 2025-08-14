@@ -3,12 +3,19 @@
 export const profileConfig = {
   // Personal Information
   personal: {
-    name: "Set P.",
+    name: "Set Paing Phyo",
     title: "Architectural Designer & 3D Visualization",
-    location: "Mueang Nonthaburi, Thailand",
+    location: "Baga 84 Sel baung Street Bawgawaddy, Bawgawaddy Quarter, Kyaukse, 05151, Burma(Myanmar)",
+    email: "setpaingphyo2010@gmail.com",
     rate: "$20.00",
     availability: "More than 30 hrs/week",
-    profileImage: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=800",
+    profileImage: "@assets/AZP06279aew_1755172241109.png",
+    socialLinks: {
+      facebook: "https://www.facebook.com/set.paingphyo.49534/",
+      linkedin: "https://www.facebook.com/set.paingphyo.49534/",
+      instagram: "https://www.facebook.com/set.paingphyo.49534/",
+      twitter: "https://www.facebook.com/set.paingphyo.49534/"
+    },
     // To use your own profile photo, replace the URL above with your image URL
     // Or upload your photo to attached_assets folder and use: import profileImg from "@assets/your-photo.jpg"
   },
@@ -192,7 +199,7 @@ export const profileConfig = {
     info: [
       {
         title: "Location",
-        value: "Mueang Nonthaburi, Thailand"
+        value: "Baga 84 Sel baung Street Bawgawaddy, Bawgawaddy Quarter, Kyaukse, 05151, Burma(Myanmar)"
       },
       {
         title: "Availability",

@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { MapPin, Clock, DollarSign, Languages, Linkedin, Instagram } from "lucide-react";
+import { MapPin, Clock, DollarSign, Languages, Linkedin, Instagram, Mail, Facebook } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
@@ -155,7 +155,26 @@ export default function ContactSection() {
                   variant="outline"
                   size="icon"
                   className="hover:bg-accent hover:text-accent-foreground transition-colors duration-300"
+                  data-testid="email-link"
+                  onClick={() => window.open(`mailto:${profileConfig.personal.email}`, '_blank')}
+                >
+                  <Mail size={20} />
+                </Button>
+                <Button
+                  variant="outline"
+                  size="icon"
+                  className="hover:bg-accent hover:text-accent-foreground transition-colors duration-300"
+                  data-testid="facebook-link"
+                  onClick={() => window.open(profileConfig.personal.socialLinks.facebook, '_blank')}
+                >
+                  <Facebook size={20} />
+                </Button>
+                <Button
+                  variant="outline"
+                  size="icon"
+                  className="hover:bg-accent hover:text-accent-foreground transition-colors duration-300"
                   data-testid="linkedin-link"
+                  onClick={() => window.open(profileConfig.personal.socialLinks.linkedin, '_blank')}
                 >
                   <Linkedin size={20} />
                 </Button>
@@ -164,6 +183,7 @@ export default function ContactSection() {
                   size="icon"
                   className="hover:bg-accent hover:text-accent-foreground transition-colors duration-300"
                   data-testid="instagram-link"
+                  onClick={() => window.open(profileConfig.personal.socialLinks.instagram, '_blank')}
                 >
                   <Instagram size={20} />
                 </Button>
